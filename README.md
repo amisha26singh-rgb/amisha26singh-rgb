@@ -2,19 +2,19 @@
 
 \<!-- ANIMATED HEADER -->
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF8C69,50\:F9D423,100:8E44AD&height=200&section=header&text=Amisha%20Kumari&fontSize=55&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF8C69,50\:F9D423,100:8E44AD\&height=200\&section=header\&text=Amisha%20Kumari\&fontSize=55\&fontColor=ffffff\&animation=fadeIn)" width="100%" />
-\</p>
+</p>
 
 \<!-- TYPING ANIMATION -->
 
-\<h3 align="center">
+<h3 align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&center=true&vCenter=true&width=650&height=60&color=FF8C69&lines=PGDM+Student+%40+FIIB;HRM+Specialization;Aspiring+HR+Analyst;Talent+Acquisition+Enthusiast;People+%7C+Data+%7C+Technology](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=22\&pause=1000\&center=true\&vCenter=true\&width=650\&height=60\&color=FF8C69\&lines=PGDM+Student+%40+FIIB;HRM+Specialization;Aspiring+HR+Analyst;Talent+Acquisition+Enthusiast;People+%7C+Data+%7C+Technology)" />
-\</h3>
+</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=amisha26singh-rgb&label=PROFILE+VIEWS&color=8E44AD&style=for-the-badge](https://komarev.com/ghpvc/?username=amisha26singh-rgb\&label=PROFILE+VIEWS\&color=8E44AD\&style=for-the-badge)" />
-\</p>
+</p>
 
 ---
 
